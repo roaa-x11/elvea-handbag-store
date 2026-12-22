@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>ELVÉA 👜</title>
+
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+        <!-- Bootstrap Icons -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+        <!--font link-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <style>
+ body{
+             overflow-x: hidden;
+             font-family: 'Jost', sans-serif;
+            }
+        .font-size {
+            font-family: 'Jost', sans-serif;
+            letter-spacing:8px;
+        }
+.height{
+height: 500px;
+}
+
+
+.carousel-indicators {
+    display: flex;
+    text-align: end;
+  
+}
+
+.carousel-indicators button {
+    background-color: #72AEC8;
+    width: 20px;
+    height: 20px;
+  
+}
+
+.carousel-indicators button.active {
+    background-color: #72AEC8;
+}
+
+.link-hover-color:hover{
+ color: #72AEC8;     }
+
+ .link-hover-color{
+    color: black;
+ }
+
+
+ .carousel-control-prev-icon,.carousel-control-next-icon{
+    color: #72AEC8;
+    background-color: white;
+ }
+
+ .btn-color{
+    background-color: #72AEC8;
+    color: aliceblue;
+ }
+
+  .btn-color:hover{
+    background-color:white;
+    color: #72AEC8;
+    border-color: #1a6a8d;
+ }
+
+ i:hover{
+    color: #72AEC8;
+ }
+
+ .hover-text:hover{
+color: #72AEC8;
+ }
+ 
+ .nav-link:hover{
+    color: #72AEC8;
+ }
+
+.product-card .add-to-cart-btn {
+    bottom: 15px;
+    opacity: 0;
+    visibility: hidden;
+    font-size: 0.8rem;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease-out;
+    transform: translateY(-50px);
+}
+
+
+.product-card:hover .add-to-cart-btn {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(-50px);
+}
+
+
+.post-insta {
+    position: absolute;
+    left: 50%;
+    bottom: 15px;
+    color: #a6a6a1;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.5s ease-out;
+    transform: translateY(-20px);
+    z-index: 2;
+}
+
+
+.insta-container:hover .post-insta {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(-20px);
+}
+        </style>
+    </head>
+    <body>
+        <div class="container-fluid m-0 p-0">
+            <!-- Navbar -->
+            <nav class="navbar navbar-expand-sm">
+                <div class="container-fluid p-2">
+                    <!-- Brand -->
+                    <a href="./index.html" class="navbar-brand font-size fw-semibold ms-3">
+                        ELVÉA
+                        <i class="bi bi-handbag-fill fs-5" style="margin-left: -17px; color: #72AEC8;"></i>
+                    </a>
+                    <!-- Mobile button -->
+                    <button
+                        type="button"
+                        class="navbar-toggler"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#navbarNav"
+                        aria-controls="navbarNav"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation"
+                    >
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <!-- Navbar links -->
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ms-auto gap-3">
+                            <!-- home -->
+                            <li class="nav-item">
+                                <a href="./index.html" class="nav-link active" style="color: #72AEC8;">
+                                    HOME
+                                </a>
+                            </li>
+                            <!-- services -->
+                            <li class="nav-item">
+                                <a href="#services" class="nav-link ">
+                                    SERVICES
+                                </a>
+                            </li>
+                            <!-- product -->
+                            <li class="nav-item">
+                                <a href="#products" class="nav-link">
+                                    PRODUCTS
+                                </a>
+                            </li>
+                            <!-- collections -->
+                            <li class="nav-item">
+                                <a href="#best-sallers" class="nav-link">
+                                    COLLECTIONS
+                                </a>
+                            </li>
+                            <!-- sale -->
+                            <li class="nav-item">
+                                <a href="#sale" class="nav-link">
+                                    SALE
+                                </a>
+                            </li>
+                            <!-- blog -->
+                            <li class="nav-item">
+                                <a href="#blog" class="nav-link">
+                                    BLOG
+                                </a>
+                            </li>
+                            <!-- pages -->
+                            <li class="nav-item dropdown me-4">
+                                <a
+                                    href="#"
+                                    class="nav-link dropdown-toggle"
+                                    role="button"
+                                    data-bs-toggle="dropdown"
+                                    aria-expanded="false"
+                                >
+                                    PAGES
+                                </a>
+                                <!-- Dropdown -->
+                                <ul class="dropdown-menu">
+                                    <li>
+                                        <a class="dropdown-item" href="./index.html">
+                                            ABOUT
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="./index.html">
+                                            BLOG
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="./index.html">
+                                            SHOP
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="./index.html">
+                                            CART
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="./index.html">
+                                            CHECKOUT
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="./index.html">
+                                            SINGLE POST
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="./index.html">
+                                            SINGLE PRODUCT
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item" href="./index.html">
+                                            CONTACT
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                        <!-- Right icons -->
+                        <div class="d-flex align-items-center gap-3 me-4">
+                            <!-- Search -->
+                            <a href="#" class="text-dark">
+                                <i class="bi bi-search fs-5"></i>
+                            </a>
+                            <!-- User -->
+                            <a href="#" class="text-dark">
+                                <i class="bi bi-person-fill fs-5"></i>
+                            </a>
+                            <!-- Cart -->
+                            <a href="#" class="text-dark position-relative">
+                                <i class="bi bi-cart3 fs-5"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+            <!--hero -->
+            <div
+                id="heroCarousel"
+                class="carousel slide text-dark"
+                data-bs-ride="carousel"
+                style="background-color: #e2e2e0;"
+            >
+                <!-- Carousel  -->
+                <div class="carousel-inner">
+                    <!-- slide 1 -->
+                    <div class="carousel-item active">
+                        <div class="container-fluid py-5">
+                            <div class="row align-items-center justify-content-center">
+                                <div class="col-md-5 ms-auto">
+                                    <p class="display-2  ">ELEVATE YOUR STYLE.</p>
+                                    <a href="./index.html" class="btn btn-dark p-3 px-5 mt-2">SHOP NOW</a>
+                                </div>
+                                <div class="col-md-5">
+                                    <img
+                                        src="./images/bg-bag.jpg"
+                                        class="rounded shadow "
+                                        style="width: 300px;"
+                                        alt="bag"
+                                    >
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- slide 2 -->
+                    <div class="carousel-item">
+                        <div class="container-fluid py-5">
+                            <div class="row align-items-center justify-content-center">
+                                <div class="col-md-5 ms-auto">
+                                    <p class="display-2">Discover Your Perfect Bag.</p>
+                                    <a href="./index.html" class="btn btn-dark p-3 px-5 mt-2">SHOP NOW</a>
+                                </div>
+                                <div class="col-md-5">
+                                    <img
+                                        src="./images/bg-bag.jpg"
+                                        class="rounded shadow "
+                                        style="width: 300px;"
+                                        alt="bag"
+                                    >
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- right , left icon carousel -->
+                <button
+                    class="carousel-control-prev"
+                    type="button"
+                    data-bs-target="#heroCarousel"
+                    data-bs-slide="prev"
+                >
+                    <i class="bi bi-chevron-left " style="color: #72AEC8;font-size: 60px;"></i>
+                    <span class="visually-hidden">prev</span>
+                </button>
+                <button
+                    class="carousel-control-next"
+                    type="button"
+                    data-bs-target="#heroCarousel"
+                    data-bs-slide="next"
+                >
+                    <i class="bi bi-chevron-right" style="color: #72AEC8; font-size: 60px;"></i>
+                    <span class="visually-hidden">next</span>
+                </button>
+            </div>
+            <!--about-->
+            <div class="container" style="height: 180px;" id="services">
+                <div class="row justify-content-around">
+                    <div class="col-md-10 d-flex">
+                        <div class="col-md-3 d-flex mt-5">
+                            <i class="bi bi-cart3 fs-2 me-3 d-flex" style="color: #72AEC8;"></i>
+                            <div class="d-flex flex-column  w-100">
+                                <p class="h6">FREE SHIPPING</p>
+                                <p class="text-secondary">Free worldwide shipping on all luxury handbag orders over $100.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 d-flex mt-5">
+                            <i class="bi bi-award fs-2 me-3 d-flex" style="color: #72AEC8;"></i>
+                            <div class="d-flex flex-column  w-100">
+                                <p class="h6">QUALITY GUARANTEE</p>
+                                <p class="text-secondary">Crafted with premium materials and 100% handcrafted leather excellence.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 d-flex mt-5">
+                            <i class="bi bi-tag fs-2 me-3 d-flex" style="color: #72AEC8;"></i>
+                            <div class="d-flex flex-column  w-100">
+                                <p class="h6">DAILY OFFERS</p>
+                                <p class="text-secondary">Exclusive weekly discounts on limited edition bag collections.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 d-flex mt-5">
+                            <i class="bi bi-shield-check fs-2 me-3 d-flex" style="color: #72AEC8;"></i>
+                            <div class="d-flex flex-column  w-100">
+                                <p class="h6">100% SECURE PAYMENT</p>
+                                <p class="text-secondary">Encrypted and completely safe checkout with all credit cards.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--collections-->
+            <div class="container mt-5" style="min-height: 600px;" id="products">
+                <div class="row justify-content-center">
+                    <div class="col-md-10 d-flex justify-content-between align-items-center">
+                        <h3 class="fs-1 fw-bold">New Collection</h3>
+                        <a href="./index.html" class="link-dark fw-light text-decoration-none">GO TO SHOP</a>
+                    </div>
+                    <div class="col-md-10 mt-4">
+                        <div id="slides-with-indicators" class="carousel slide pb-5" data-bs-ride="carousel">
+                            <div class="carousel-indicators" style="bottom: -10px;">
+                                <button
+                                    type="button"
+                                    class="active"
+                                    data-bs-target="#slides-with-indicators"
+                                    data-bs-slide-to="0"
+                                ></button>
+                                <button type="button" data-bs-target="#slides-with-indicators" data-bs-slide-to="1"></button>
+                            </div>
+                            <div class="carousel-inner">
+                                <!-- slide 1 -->
+                                <div class="carousel-item active">
+                                    <div class="collections d-flex gap-4 justify-content-center">
+                                        <!-- collection 1 -->
+                                        <div class="collection-item">
+                                            <div class="product-card position-relative overflow-hidden rounded">
+                                                <img src="./images/bag-1.jpg" alt="Classic Leather Bag" style="width: 240px; height: 340px; object-fit: cover;">
+                                                <button type="button" class="btn btn-secondary add-to-cart-btn position-absolute start-50 translate-middle-x py-2 px-3 shadow-sm text-uppercase fw-semibold">
+                                                    ADD TO CART
+                                                    <i class="bi bi-cart ms-1"></i>
+                                                </button>
+                                            </div>
+                                            <div class="d-flex justify-content-between align-items-center mt-3 fs-6">
+                                                <p class="h6 fw-normal m-0">Classic Leather Bag</p>
+                                                <p class="fw-bold m-0" style="color: #72AEC8;">$89</p>
+                                            </div>
+                                        </div>
+                                        <!-- collection 2 -->
+                                        <div class="collection-item">
+                                            <div class="product-card position-relative overflow-hidden rounded">
+                                                <img src="./images/bag-3.jpg" alt="Mini Crossbody Bag" style="width: 240px; height: 340px; object-fit: cover;">
+                                                <button type="button" class="btn btn-secondary add-to-cart-btn position-absolute start-50 translate-middle-x py-2 px-3 shadow-sm text-uppercase fw-semibold">
+                                                    ADD TO CART
+                                                    <i class="bi bi-cart ms-1"></i>
+                                                </button>
+                                            </div>
+                                            <div class="d-flex justify-content-between align-items-center mt-3 fs-6">
+                                                <p class="h6 fw-normal m-0">Mini Crossbody Bag</p>
+                                                <p class="fw-bold m-0" style="color: #72AEC8;">$75</p>
+                                            </div>
+                                        </div>
+                                        <!-- collection 3 -->
+                                        <div class="collection-item">
+                                            <div class="product-card position-relative overflow-hidden rounded">
+                                                <img src="./images/bag-4.jpg" alt="Daily Tote Bag" style="width: 240px; height: 340px; object-fit: cover;">
+                                                <button type="button" class="btn btn-secondary add-to-cart-btn position-absolute start-50 translate-middle-x py-2 px-3 shadow-sm text-uppercase fw-semibold">
+                                                    ADD TO CART
+                                                    <i class="bi bi-cart ms-1"></i>
+                                                </button>
+                                            </div>
+                                            <div class="d-flex justify-content-between align-items-center mt-3 fs-6">
+                                                <p class="h6 fw-normal m-0">Daily Tote Bag</p>
+                                                <p class="fw-bold m-0" style="color: #72AEC8;">$59</p>
+                                            </div>
+                                        </div>
+                                        <!-- collection 4 -->
+                                        <div class="collection-item">
+                                            <div class="product-card position-relative overflow-hidden rounded">
+                                                <img src="./images/bag-2.jpg" alt="Elegant Shoulder Bag" style="width: 240px; height: 340px; object-fit: cover;">
+                                                <button type="button" class="btn btn-secondary add-to-cart-btn position-absolute start-50 translate-middle-x py-2 px-3 shadow-sm text-uppercase fw-semibold">
+                                                    ADD TO CART
+                                                    <i class="bi bi-cart ms-1"></i>
+                                                </button>
+                                            </div>
+                                            <div class="d-flex justify-content-between align-items-center mt-3 fs-6">
+                                                <p class="h6 fw-normal m-0">Elegant Shoulder Bag</p>
+                                                <p class="fw-bold m-0" style="color: #72AEC8;">$89</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- slide 2 -->
+                                <div class="carousel-item">
+                                    <div class="collections d-flex gap-4 justify-content-center">
+                                        <!-- collection 5 -->
+                                        <div class="collection-item">
+                                            <div class="product-card position-relative overflow-hidden rounded">
+                                                <img src="./images/bag-5.jpg" alt="Luna Handbag" style="width: 240px; height: 340px; object-fit: cover;">
+                                                <button type="button" class="btn btn-secondary add-to-cart-btn position-absolute start-50 translate-middle-x py-2 px-3 shadow-sm text-uppercase fw-semibold">
+                                                    ADD TO CART
+                                                    <i class="bi bi-cart ms-1"></i>
+                                                </button>
+                                            </div>
+                                            <div class="d-flex justify-content-between align-items-center mt-3 fs-6">
+                                                <p class="h6 fw-normal m-0">Luna Handbag</p>
+                                                <p class="fw-bold m-0" style="color: #72AEC8;">$95</p>
+                                            </div>
+                                        </div>
+                                        <!-- collection 6 -->
+                                        <div class="collection-item">
+                                            <div class="product-card position-relative overflow-hidden rounded">
+                                                <img src="./images/bag-6.jpg" alt="Chic Mini Bag" style="width: 240px; height: 340px; object-fit: cover;">
+                                                <button type="button" class="btn btn-secondary add-to-cart-btn position-absolute start-50 translate-middle-x py-2 px-3 shadow-sm text-uppercase fw-semibold">
+                                                    ADD TO CART
+                                                    <i class="bi bi-cart ms-1"></i>
+                                                </button>
+                                            </div>
+                                            <div class="d-flex justify-content-between align-items-center mt-3 fs-6">
+                                                <p class="h6 fw-normal m-0">Chic Mini Bag</p>
+                                                <p class="fw-bold m-0" style="color: #72AEC8;">$69</p>
+                                            </div>
+                                        </div>
+                                        <!--collection 7 -->
+                                        <div class="collection-item">
+                                            <div class="product-card position-relative overflow-hidden rounded">
+                                                <img src="./images/bag-7.jpg" alt="Urban Shoulder Bag" style="width: 240px; height: 340px; object-fit: cover;">
+                                                <button type="button" class="btn btn-secondary add-to-cart-btn position-absolute start-50 translate-middle-x py-2 px-3 shadow-sm text-uppercase fw-semibold">
+                                                    ADD TO CART
+                                                    <i class="bi bi-cart ms-1"></i>
+                                                </button>
+                                            </div>
+                                            <div class="d-flex justify-content-between align-items-center mt-3 fs-6">
+                                                <p class="h6 fw-normal m-0">Urban Shoulder Bag</p>
+                                                <p class="fw-bold m-0" style="color: #72AEC8;">$85</p>
+                                            </div>
+                                        </div>
+                                        <!-- collection 8 -->
+                                        <div class="collection-item">
+                                            <div class="product-card position-relative overflow-hidden rounded">
+                                                <img src="./images/bag-8.jpg" alt="Soft Leather Tote" style="width: 240px; height: 340px; object-fit: cover;">
+                                                <button type="button" class="btn btn-secondary add-to-cart-btn position-absolute start-50 translate-middle-x py-2 px-3 shadow-sm text-uppercase fw-semibold">
+                                                    ADD TO CART
+                                                    <i class="bi bi-cart ms-1"></i>
+                                                </button>
+                                            </div>
+                                            <div class="d-flex justify-content-between align-items-center mt-3 fs-6">
+                                                <p class="h6 fw-normal m-0">Soft Leather Tote</p>
+                                                <p class="fw-bold m-0" style="color: #72AEC8;">$120</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--Best Sellers-->
+            <div class="container mt-3" style="height: 600px;" id="best-sallers">
+                <div class="row justify-content-center">
+                    <div class="col-md-10 d-flex justify-content-between">
+                        <h3 class="fs-1">Best Sellers</h3>
+                        <a href="./index.html" class="link-dark fw-lighter me-3 mt-2">GO TO SHOP</a>
+                    </div>
+                    <div class="col-md-10 mt-4">
+                        <div id="slides-with-indicators-seller" class="carousel slide d-flex align-items-end py-5" data-bs-ride="carousel">
+                            <div class="carousel-indicators">
+                                <button
+                                    type="button"
+                                    class="active"
+                                    data-bs-target="#slides-with-indicators-seller"
+                                    data-bs-slide-to="0"
+                                ></button>
+                                <button type="button" data-bs-target="#slides-with-indicators-seller" data-bs-slide-to="1"></button>
+                            </div>
+                            <!--collection 1-->
+                            <div class="carousel-ineer">
+                                <div class="carousel-item active">
+                                    <div class="collections d-flex gap-5 justify-content-center">
+                                        <div class="seller-1">
+                                            <img
+                                                src="./images/bag-6.jpg"
+                                                alt=""
+                                                width="240px"
+                                                height="340px"
+                                            >
+                                            <div class="d-flex mt-4 fs-5">
+                                                <p class="h5 fw-normal me-3 px-2">Chic Mini Bag</p>
+                                                <p style="color: #72AEC8;">$69</p>
+                                            </div>
+                                        </div>
+                                        <div class="seller-2">
+                                            <img
+                                                src="./images/bag-3.jpg"
+                                                alt=""
+                                                width="240px"
+                                                height="340px"
+                                            >
+                                            <div class="d-flex mt-4 fs-5">
+                                                <p class="h5 fw-normal me-3 px-2">Mini Crossbody Bag</p>
+                                                <p style="color: #72AEC8;">$75</p>
+                                            </div>
+                                        </div>
+                                        <div class="seller-3">
+                                            <img
+                                                src="./images/bag-2.jpg"
+                                                alt=""
+                                                width="240px"
+                                                height="340px"
+                                            >
+                                            <div class="d-flex mt-4 fs-5">
+                                                <p class="h5 fw-normal me-3">Elegant Shoulder Bag</p>
+                                                <p style="color: #72AEC8;">$89</p>
+                                            </div>
+                                        </div>
+                                        <div class="seller-4">
+                                            <img
+                                                src="./images/bag-1.jpg"
+                                                alt=""
+                                                width="240px"
+                                                height="340px"
+                                            >
+                                            <div class="d-flex mt-4 fs-5">
+                                                <p class="h5 fw-normal me-3 px-2">Classic Leather Bag</p>
+                                                <p style="color: #72AEC8;">$89</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!--seller 2-->
+                                <div class="carousel-item">
+                                    <div class="collections d-flex gap-5 justify-content-center">
+                                        <div class="seller-5">
+                                            <img
+                                                src="./images/bag-7.jpg"
+                                                alt=""
+                                                width="240px"
+                                                height="340px"
+                                            >
+                                            <div class="d-flex mt-4 fs-5">
+                                                <p class="h5 fw-normal me-5 px-3">Urban Shoulder Bag</p>
+                                                <p style="color: #72AEC8;">$85</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--New SEASON SALE-->
+            <div class="container-fluid py-5" style="background-color: #e2e2e0;" id="sale">
+                <div class="row align-items-center justify-content-center">
+                    <div class="col-md-5 ms-auto">
+                        <p class="fs-5 ms-2 fw-semibold">20% OFF</p>
+                        <p class="display-3">NEW SEASON SALE</p>
+                        <p class="lead">Discover our new collection and enjoy special prices for a limited time.</p>
+                        <a href="./index.html" class="btn btn-dark p-3 px-5 mt-4">SHOP SALE</a>
+                    </div>
+                    <div class="col-md-5">
+                        <img
+                            src="./images/bg-3-bag.jpg"
+                            class="rounded shadow"
+                            style="width: 400px; height: 500px;"
+                            alt="bag"
+                        >
+                    </div>
+                </div>
+            </div>
+            <div class="container mt-5" style="height: 600px;">
+                <div class="row justify-content-center">
+                    <div class="col-md-10 d-flex justify-content-between">
+                        <h3 class="fs-2">Latest From Our Journal</h3>
+                        <a href="./index.html" class="link-dark fw-lighter me-3 mt-2">READ BLOG</a>
+                    </div>
+                    <div class="col-md-10 mt-4 d-flex mt-5">
+                        <div class="col-md-4">
+                            <img
+                                src="./images/bg-4-bag.jpg"
+                                alt=""
+                                height="300px"
+                                width="270px"
+                                class="rounded shadow mb-3"
+                            >
+                            <span class="d-inline-flex text-secondary" style="font-size: 14px;">
+                                FEB 22,2024
+                                <p style="font-size: 14px;" class="ms-2">- How to Choose the Perfect Bag</p>
+                            </span>
+                            <a class="text-wrap w-75 text-center  d-block  text-decoration-none link-hover-color" href="./index.html">Discover the perfect bag for your daily style and lifestyle.</a>
+                        </div>
+                        <div class="col-md-4">
+                            <img
+                                src="./images/bg-2-bag.jpg"
+                                alt=""
+                                height="300px"
+                                width="270px"
+                                class="rounded shadow mb-3"
+                            >
+                            <span class="d-inline-flex text-secondary" style="font-size: 14px;">
+                                JUN 27,2025 -
+                                <p style="font-size: 14px;" class="ms-1 text-wrap">Ways to Style Your Favorite Handbag</p>
+                            </span>
+                            <a class="text-wrap w-75 text-center  d-block  text-decoration-none link-hover-color" href="./index.html">Simple styling ideas to make your favorite bag stand out.</a>
+                        </div>
+                        <div class="col-md-4">
+                            <img
+                                src="./images/bg-bag.jpg"
+                                alt=""
+                                height="300px"
+                                width="270px"
+                                class="rounded shadow mb-3"
+                            >
+                            <span class="d-inline-flex text-secondary" style="font-size: 14px;">
+                                OCT 15,2026
+                                <p style="font-size: 14px;" class="ms-2">- The Must-Have Bags of the Season</p>
+                            </span>
+                            <a class="text-wrap w-75 text-center  d-block  text-decoration-none link-hover-color" href="./index.html">Explore the latest bag trends and find your new favorite.</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--blog-->
+            <div class="col-9 d-flex justify-content-center m-auto" id="blog">
+                <div id="slides-with-indicators2" class="carousel slide carousel-box mt-5 py-5 w-100" data-bs-ride="carousel">
+                    <p class="fw-normal  mb-4 h1 text-uppercase text-center" style="letter-spacing: 2px;">What Our Clients Say</p>
+                    <!-- Carousel-->
+                    <div class="carousel-inner text-dark">
+                        <!-- slide 1 -->
+                        <div class="carousel-item active" data-bs-interval="5000">
+                            <div class="col-9 col-md-8 col-lg-6 text-center mx-auto">
+                                <i class="bi bi-quote display-1 d-block lh-1" style="color: #72AEC8;"></i>
+                                <h5 class="mt-2 mb-4 fw-normal lh-base">
+                                    ELVÉA bags are the perfect blend of elegance and functionality. The leather quality is outstanding, and it instantly elevates any outfit I wear.
+                                </h5>
+                                <!-- starts -->
+                                <div class="mb-3" style="color: #72AEC8;">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </div>
+                                <p class="h5 fw-semibold text-uppercase">Sofia Romano</p>
+                            </div>
+                        </div>
+                        <!-- slide 2 -->
+                        <div class="carousel-item" data-bs-interval="5000">
+                            <div class="col-9 col-md-8 col-lg-6 text-center mx-auto">
+                                <i class="bi bi-quote display-1 d-block lh-1" style="color: #72AEC8;"></i>
+                                <h5 class="mt-2 mb-4 fw-normal lh-base">
+                                    I’ve been using my leather handbag daily for months now. The craftsmanship is incredible, and it still looks as pristine as the day I unboxed it!
+                                </h5>
+                                <!-- starts -->
+                                <div class="mb-3" style="color: #72AEC8;">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </div>
+                                <p class="h5 fw-semibold text-uppercase">Marco Bellini</p>
+                            </div>
+                        </div>
+                        <!-- slide 3 -->
+                        <div class="carousel-item" data-bs-interval="5000">
+                            <div class="col-9 col-md-8 col-lg-6 text-center mx-auto">
+                                <i class="bi bi-quote display-1 d-block lh-1" style="color: #72AEC8;"></i>
+                                <h5 class="mt-2 mb-4 fw-normal lh-base">
+                                    Absolutely obsessed with the design and attention to detail. Fast shipping, beautiful packaging, and a handbag that turns heads everywhere I go.
+                                </h5>
+                                <!-- starts -->
+                                <div class="mb-3" style="color: #72AEC8;">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </div>
+                                <p class="h5 fw-semibold text-uppercase">Elena Rossi</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button
+                        class="carousel-control-prev"
+                        type="button"
+                        data-bs-target="#slides-with-indicators2"
+                        data-bs-slide="prev"
+                    >
+                        <i class="bi bi-chevron-left fs-1" style="color: #72AEC8;"></i>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button
+                        class="carousel-control-next"
+                        type="button"
+                        data-bs-target="#slides-with-indicators2"
+                        data-bs-slide="next"
+                    >
+                        <i class="bi bi-chevron-right fs-1" style="color: #72AEC8;"></i>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+            <!--News Letter-->
+            <div class="col-md-9 d-flex justify-content-center m-auto  mt-5" style="height: 250px;" id="blog">
+                <div class="content bg-dark d-flex" style="height: 160px; width: 960px;">
+                    <div class="col-md-6 d-flex flex-column  justify-content-start align-items-start mt-4 ms-5">
+                        <h3 class="text-white">Join Our Bag Club</h3>
+                        <p class="text-secondary text-start w-75">Be the first to discover new collections, exclusive offers and styling inspiration.</p>
+                    </div>
+                    <div class="col-md-5">
+                        <div class="input-group mt-5 ">
+                            <input type="email" class="form-control" placeholder="Enter your Email Address">
+                            <button type="button" class="btn btn-color">SUBSCRIBE</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Follow Our Style Section -->
+            <div class="col-md-12 text-center" style="height: 400px;">
+                <h3 class="mb-5">Follow Our Style</h3>
+                <div class="row justify-content-center">
+                    <div class="col-md-10 d-flex gap-3">
+                        <!-- Image 1 -->
+                        <div class="insta-container position-relative overflow-hidden rounded">
+                            <img
+                                src="./images/b1.jpg"
+                                alt="Style 1"
+                                width="240px"
+                                height="240px"
+                                style="object-fit: cover;"
+                            >
+                            <a href="https://instagram.com" target="_blank" class="post-insta">
+                                <i class="bi bi-instagram fs-1"></i>
+                            </a>
+                        </div>
+                        <!-- Image 2 -->
+                        <div class="insta-container position-relative overflow-hidden rounded">
+                            <img
+                                src="./images/b2.jpg"
+                                alt="Style 2"
+                                width="240px"
+                                height="240px"
+                                style="object-fit: cover;"
+                            >
+                            <a href="https://instagram.com" target="_blank" class="post-insta">
+                                <i class="bi bi-instagram fs-1"></i>
+                            </a>
+                        </div>
+                        <!-- Image 3 -->
+                        <div class="insta-container position-relative overflow-hidden rounded">
+                            <img
+                                src="./images/b3.jpg"
+                                alt="Style 3"
+                                width="240px"
+                                height="240px"
+                                style="object-fit: cover;"
+                            >
+                            <a href="https://instagram.com" target="_blank" class="post-insta">
+                                <i class="bi bi-instagram fs-1"></i>
+                            </a>
+                        </div>
+                        <!-- Image 4 -->
+                        <div class="insta-container position-relative overflow-hidden rounded">
+                            <img
+                                src="./images/b4.jpg"
+                                alt="Style 4"
+                                width="240px"
+                                height="240px"
+                                style="object-fit: cover;"
+                            >
+                            <a href="https://instagram.com" target="_blank" class="post-insta">
+                                <i class="bi bi-instagram fs-1"></i>
+                            </a>
+                        </div>
+                        <!-- Image 5 -->
+                        <div class="insta-container position-relative overflow-hidden rounded">
+                            <img
+                                src="./images/b5.jpg"
+                                alt="Style 5"
+                                width="240px"
+                                height="240px"
+                                style="object-fit: cover;"
+                            >
+                            <a href="https://instagram.com" target="_blank" class="post-insta">
+                                <i class="bi bi-instagram fs-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--footer-->
+            <footer class="footer mt-5 py-4">
+                <div class="container px-5">
+                    <div class="row justify-content-center">
+                        <!--  (Logo & Social media) -->
+                        <div class="col-md-3">
+                            <a href="./index.html" class="navbar-brand font-size fw-semibold fs-5">
+                                ELVÉA
+                                <i class="bi bi-handbag-fill fs-5" style="margin-left: -17px; color: #72AEC8;"></i>
+                            </a>
+                            <p class="text-secondary mt-3 w-75">Timeless bags designed for your everyday style.</p>
+                            <div class="d-flex align-items-center gap-3">
+                                <a href="#" class="text-secondary">
+                                    <i class="bi bi-facebook fs-5"></i>
+                                </a>
+                                <a href="#" class="text-secondary">
+                                    <i class="bi bi-instagram fs-5"></i>
+                                </a>
+                                <a href="#" class="text-secondary">
+                                    <i class="bi bi-twitter fs-5"></i>
+                                </a>
+                                <a href="#" class="text-secondary">
+                                    <i class="bi bi-linkedin fs-5"></i>
+                                </a>
+                                <a href="#" class="text-secondary">
+                                    <i class="bi bi-youtube fs-5"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <!-- (Quick Links) -->
+                        <div class="col-md-3">
+                            <h4 class="fw-normal mb-4">Quick Links</h4>
+                            <ul class="list-unstyled">
+                                <li class="mb-3">
+                                    <a href="./index.html" class=" nav-link p-0">Home</a>
+                                </li>
+                                <li class="mb-3">
+                                    <a href="./index.html" class="nav-link  p-0">About</a>
+                                </li>
+                                <li class="mb-3">
+                                    <a href="./index.html" class=" nav-link  p-0">Shop</a>
+                                </li>
+                                <li class="mb-3">
+                                    <a href="./index.html" class="nav-link  p-0">Blogs</a>
+                                </li>
+                                <li class="mb-3">
+                                    <a href="./index.html" class=" nav-link  p-0">Contact</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <!--  (Help & Info) -->
+                        <div class="col-md-3">
+                            <h4 class="fw-normal mb-4">Help & Info</h4>
+                            <ul class="list-unstyled">
+                                <li class="mb-3">
+                                    <a href="./index.html" class=" nav-link  p-0">Track Your Order</a>
+                                </li>
+                                <li class="mb-3">
+                                    <a href="./index.html" class=" nav-link p-0">Returns Policies</a>
+                                </li>
+                                <li class="mb-3">
+                                    <a href="./index.html" class=" nav-link  p-0">Shipping + Delivery</a>
+                                </li>
+                                <li class="mb-3">
+                                    <a href="./index.html" class=" nav-link  p-0">Contact Us</a>
+                                </li>
+                                <li class="mb-3">
+                                    <a href="./index.html" class=" nav-link  p-0">Faqs</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <!--  (Contact Us) -->
+                        <div class="col-md-3">
+                            <h4 class="fw-normal mb-4">Contact Us</h4>
+                            <p class="mb-1">Do you have any queries or suggestions?</p>
+                            <p>
+                                <strong class="hover-text">yourinfo@gmail.com</strong>
+                            </p>
+                            <p class="mb-1">If you need support? Just give us a call.</p>
+                            <p>
+                                <strong class="hover-text">+55 111 222 333 44</strong>
+                            </p>
+                        </div>
+                    </div>
+                    <hr class="mt-4">
+                    <p class="text-center lead fs-6 mt-4">
+                        Copyright
+                        <strong style="color: #72AEC8;">ROAA ALALI</strong>
+                        &copy;2026 All rights reserved
+                    </p>
+                </div>
+            </footer>
+        </div>
+    </div>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
